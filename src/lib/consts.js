@@ -13,4 +13,5 @@ export const AUTHOR = {
   URL: "https://pr4j3sh.github.io/pr4j3sh/",
   CHAT: "https://chatw4j3.vercel.app/",
   GITHUB: "https://github.com/pr4j3sh",
+  PROJECTS: "https://pr4j3sh.github.io/projects/",
 };

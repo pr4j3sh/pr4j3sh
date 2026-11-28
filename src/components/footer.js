@@ -5,6 +5,8 @@ const component = `<footer>
           &copy; <a href="${AUTHOR.URL}" target="_blank">${AUTHOR.USERNAME}</a>
         </p>
         <article class="btns">
+          <a href="${AUTHOR.PROJECTS}" target="_blank">projects</a>
+          <span>/</span>
           <a href="${AUTHOR.CHAT}" target="_blank">chat</a>
           <span>/</span>
           <a href="${AUTHOR.GITHUB}" target="_blank">github</a>
